@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Music MMORPG",
+    "slug": "musicmorpg",
+    "version": "1.0.0",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTabletMode": true
+    },
+    "android": {
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ],
+      "package": "com.musicmorpg.app"
+    },
+    "web": {
+    },
+
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "sdk": "48.0.0",
+  "name": "Music MMORPG",
+  "slug": "musicmorpg",
+  "version": "1.0.0",
+  "assetBundlePatterns": ["**/*"],
+  "runtimeVersion": "1.0.0"
+}
